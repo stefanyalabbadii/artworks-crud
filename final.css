@@ -1,0 +1,72 @@
+body {
+    background-color: #f7f7f7;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #6a7fcb; 
+}
+
+.wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f0e6f6; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.access {
+    background-color: #fde4cf; 
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.artworks {
+    background-color: #e4f9f5; 
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.artwork-item {
+    background-color: #ffecd2; 
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.updateForm {
+    background-color: #ffc5bf;  
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #a8e6cf; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #71c9ce; 
+}
+
+input[type="text"] {
+    padding: 5px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
